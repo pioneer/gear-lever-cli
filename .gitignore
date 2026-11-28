@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+dist/
+*.egg-info/
+
+# Local credentials and tooling
+/.aws/
+/.agents/
+/.codex/
+.env
+.env.*
+!.env.example
